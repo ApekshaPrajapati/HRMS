@@ -16,7 +16,8 @@ import {
 import AsyncStorage from "@react-native-async-storage/async-storage";
 import { Ionicons } from "@expo/vector-icons";
 
-const API_URL = "http://localhost:5001/api"; // Android emulator: http://10.0.2.2:5001/api. Set your machine's LAN IP for a physical device.
+const API_URL =
+  process.env.EXPO_PUBLIC_API_URL || "http://localhost:5001/api"; // Set to the hosted API URL for production builds.
 const C = {
   ink: "#17243A",
   muted: "#7C8799",

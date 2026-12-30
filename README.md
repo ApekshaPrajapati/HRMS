@@ -70,8 +70,49 @@ All routes are prefixed with `/api`. Routes other than registration, login, and 
 | PATCH | `/leaves/:id/status` | Admin | Approve or reject a pending request |
 | GET | `/dashboard` | Signed in | Get role-specific dashboard metrics |
 
+## Deploy the web app and API on Render
+
+Render hosts the API and browser version of this Expo app as two services. Render can host the exported web app and backend. It does not create installable Android or iOS app builds.
+
+### 1. Put the project in a Git repository
+
+Push the project to GitHub or another Git provider connected to Render. Keep `server/.env` and any root `.env` file out of Git. Put production credentials in the Render service Environment settings.
+
+### 2. Set up MongoDB Atlas
+
+Create a MongoDB Atlas database and database user, then copy its driver connection URI. Add the outbound IP ranges shown for the Render API service to Atlas Network Access. The local `127.0.0.1` URI used for development will not work from Render.
+
+### 3. Deploy the API as a Render Web Service
+
+Create a **Web Service** from the repository. Set root directory to `server`, build command to `npm install`, and start command to `npm start`. Add these environment variables in Render:
+
+| Name | Value |
+| --- | --- |
+| `MONGODB_URI` | Your MongoDB Atlas connection URI |
+| `JWT_SECRET` | A long, random secret value |
+| `JWT_EXPIRES_IN` | `7d` |
+| `CORS_ORIGIN` | The exact static site origin, such as `https://peopleflow-web.onrender.com` |
+
+Render provides `PORT` automatically. The API already listens on that port and binds to `0.0.0.0`. Set the service health check path to `/health`. After deploy, note the API URL, such as `https://peopleflow-api.onrender.com`.
+
+To create an administrator account, add `ADMIN_NAME`, `ADMIN_EMAIL`, and `ADMIN_PASSWORD` to the API environment. Run `npm run seed:admin` from the `server` directory with those values available. Public registration always creates an employee account.
+
+### 4. Deploy the Expo web app as a Render Static Site
+
+Create a **Static Site** from the same repository. Leave root directory blank. Set build command to `npm install && npm run build:web`, and publish directory to `dist`. Add this build environment variable:
+
+| Name | Value |
+| --- | --- |
+| `EXPO_PUBLIC_API_URL` | The API URL with `/api`, such as `https://peopleflow-api.onrender.com/api` |
+
+Expo inserts this value into the web bundle during its build. It is public, so never put passwords or JWT secrets in it. Deploy the API first, then set `EXPO_PUBLIC_API_URL` and `CORS_ORIGIN` to the corresponding service URLs.
+
+### 5. Check the deployment
+
+Open `https://peopleflow-api.onrender.com/health` and confirm it returns a JSON status. Then open the static site and try employee registration. If the browser reports CORS, make sure `CORS_ORIGIN` exactly matches the static site's origin, including `https://` and without a trailing slash, then redeploy the API. If the API reports a MongoDB connection error, check `MONGODB_URI`, Atlas credentials, and Atlas Network Access.
+
 ## Notes
 
-- The mobile API URL is a constant near the top of `App.js`. Set it to a reachable development or deployed API URL before testing on a physical phone.
+- Locally, Expo uses the fallback API URL `http://localhost:5001/api`. Set `EXPO_PUBLIC_API_URL` in a root `.env` file to override it. Android emulators use `http://10.0.2.2:5001/api`. For Expo Go on a physical device, use the development computer's LAN IP address.
 - The demo profile is a frontend preview and does not authenticate with MongoDB.
 - This starter does not include production deployment configuration, password reset, push notifications, or geolocation. Add these based on your organization’s policies before production use.
