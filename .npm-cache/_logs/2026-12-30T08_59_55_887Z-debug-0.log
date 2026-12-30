@@ -1,0 +1,104 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.6.2
+2 info using node@v24.12.0
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:C:\Users\hp\OneDrive\Documents\React-native\.npmrc
+5 silly config load:file:C:\Users\hp\.npmrc
+6 silly config load:file:C:\Users\hp\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm install
+8 verbose argv "install" "--no-audit" "--no-fund" "--cache" ".npm-cache"
+9 verbose logfile logs-max:10 dir:C:\Users\hp\OneDrive\Documents\React-native\.npm-cache\_logs\2026-12-30T08_59_55_887Z-
+10 verbose logfile C:\Users\hp\OneDrive\Documents\React-native\.npm-cache\_logs\2026-12-30T08_59_55_887Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4496293888 maxSize:1124073472 maxEntrySize:562036736
+13 verbose shrinkwrap failed to load node_modules/.package-lock.json out of date, updated: node_modules
+14 silly idealTree buildDeps
+15 silly fetch manifest expo-constants@~17.0.8
+16 silly packumentCache full:https://registry.npmjs.org/expo-constants cache-miss
+17 http fetch GET 200 https://registry.npmjs.org/expo-constants 436ms (cache miss)
+18 silly packumentCache full:https://registry.npmjs.org/expo-constants set size:undefined disposed:false
+19 silly fetch manifest expo@~52.0.0
+20 silly packumentCache full:https://registry.npmjs.org/expo cache-miss
+21 http fetch GET 200 https://registry.npmjs.org/expo 136ms (cache miss)
+22 silly packumentCache full:https://registry.npmjs.org/expo set size:undefined disposed:false
+23 silly fetch manifest @expo/dom-webview@*
+24 silly packumentCache full:https://registry.npmjs.org/@expo%2fdom-webview cache-miss
+25 http fetch GET 200 https://registry.npmjs.org/@expo%2fdom-webview 68ms (cache miss)
+26 silly packumentCache full:https://registry.npmjs.org/@expo%2fdom-webview set size:undefined disposed:false
+27 silly fetch manifest react@18.3.1
+28 silly packumentCache full:https://registry.npmjs.org/react cache-miss
+29 http fetch GET 200 https://registry.npmjs.org/react 204ms (cache miss)
+30 silly packumentCache full:https://registry.npmjs.org/react set size:undefined disposed:false
+31 silly fetch manifest react-native@0.76.5
+32 silly packumentCache full:https://registry.npmjs.org/react-native cache-miss
+33 http fetch GET 200 https://registry.npmjs.org/react-native 222ms (cache miss)
+34 silly packumentCache full:https://registry.npmjs.org/react-native set size:undefined disposed:false
+35 silly fetch manifest @types/react@^18.2.6
+36 silly packumentCache full:https://registry.npmjs.org/@types%2freact cache-miss
+37 http fetch GET 200 https://registry.npmjs.org/@types%2freact 92ms (cache miss)
+38 silly packumentCache full:https://registry.npmjs.org/@types%2freact set size:undefined disposed:false
+39 silly fetch manifest @expo/metro-runtime@~4.0.1
+40 silly packumentCache full:https://registry.npmjs.org/@expo%2fmetro-runtime cache-miss
+41 http fetch GET 200 https://registry.npmjs.org/@expo%2fmetro-runtime 94ms (cache miss)
+42 silly packumentCache full:https://registry.npmjs.org/@expo%2fmetro-runtime set size:undefined disposed:false
+43 silly fetch manifest react-native-webview@*
+44 silly packumentCache full:https://registry.npmjs.org/react-native-webview cache-miss
+45 http fetch GET 200 https://registry.npmjs.org/react-native-webview 69ms (cache miss)
+46 silly packumentCache full:https://registry.npmjs.org/react-native-webview set size:undefined disposed:false
+47 silly fetch manifest expo-font@~13.0.4
+48 silly packumentCache full:https://registry.npmjs.org/expo-font cache-miss
+49 http fetch GET 200 https://registry.npmjs.org/expo-font 309ms (cache miss)
+50 silly packumentCache full:https://registry.npmjs.org/expo-font set size:undefined disposed:false
+51 silly placeDep ROOT expo-constants@17.0.8 REPLACE for: peopleflow-hrms@1.0.0 want: ~17.0.8
+52 silly placeDep ROOT expo-font@13.0.4 REPLACE for: peopleflow-hrms@1.0.0 want: ~13.0.4
+53 silly fetch manifest @expo/image-utils@^0.6.5
+54 silly packumentCache full:https://registry.npmjs.org/@expo%2fimage-utils cache-miss
+55 http fetch GET 200 https://registry.npmjs.org/@expo%2fimage-utils 79ms (cache miss)
+56 silly packumentCache full:https://registry.npmjs.org/@expo%2fimage-utils set size:undefined disposed:false
+57 silly placeDep ROOT @expo/image-utils@0.6.5 KEEP for: expo-asset@11.0.5 want: ^0.6.5
+58 silly reify mark retired [
+58 silly reify   'C:\\Users\\hp\\OneDrive\\Documents\\React-native\\node_modules\\expo\\node_modules\\expo-asset'
+58 silly reify ]
+59 silly reify mark retired [
+59 silly reify   'C:\\Users\\hp\\OneDrive\\Documents\\React-native\\node_modules\\expo\\node_modules\\expo-constants'
+59 silly reify ]
+60 silly reify mark retired [
+60 silly reify   'C:\\Users\\hp\\OneDrive\\Documents\\React-native\\node_modules\\expo\\node_modules\\expo-font'
+60 silly reify ]
+61 silly reify mark retired [
+61 silly reify   'C:\\Users\\hp\\OneDrive\\Documents\\React-native\\node_modules\\expo-constants'
+61 silly reify ]
+62 silly reify mark retired [
+62 silly reify   'C:\\Users\\hp\\OneDrive\\Documents\\React-native\\node_modules\\expo-font'
+62 silly reify ]
+63 silly reify moves {
+63 silly reify   'C:\\Users\\hp\\OneDrive\\Documents\\React-native\\node_modules\\expo\\node_modules\\expo-asset': 'C:\\Users\\hp\\OneDrive\\Documents\\React-native\\node_modules\\expo\\node_modules\\.expo-asset-lVYfHFWn',
+63 silly reify   'C:\\Users\\hp\\OneDrive\\Documents\\React-native\\node_modules\\expo\\node_modules\\expo-constants': 'C:\\Users\\hp\\OneDrive\\Documents\\React-native\\node_modules\\expo\\node_modules\\.expo-constants-Ac1yNFPp',
+63 silly reify   'C:\\Users\\hp\\OneDrive\\Documents\\React-native\\node_modules\\expo\\node_modules\\expo-font': 'C:\\Users\\hp\\OneDrive\\Documents\\React-native\\node_modules\\expo\\node_modules\\.expo-font-mL4c3GUM',
+63 silly reify   'C:\\Users\\hp\\OneDrive\\Documents\\React-native\\node_modules\\expo-constants': 'C:\\Users\\hp\\OneDrive\\Documents\\React-native\\node_modules\\.expo-constants-kIFN3YGM',
+63 silly reify   'C:\\Users\\hp\\OneDrive\\Documents\\React-native\\node_modules\\expo-font': 'C:\\Users\\hp\\OneDrive\\Documents\\React-native\\node_modules\\.expo-font-FUEsEIPw'
+63 silly reify }
+64 http cache expo-constants@https://registry.npmjs.org/expo-constants/-/expo-constants-17.0.8.tgz 0ms (cache hit)
+65 http cache expo-font@https://registry.npmjs.org/expo-font/-/expo-font-13.0.4.tgz 0ms (cache hit)
+66 silly tarball no local data for expo-constants@https://registry.npmjs.org/expo-constants/-/expo-constants-17.0.8.tgz. Extracting by manifest.
+67 http cache semver@https://registry.npmjs.org/semver/-/semver-7.8.6.tgz 0ms (cache hit)
+68 http cache @expo/image-utils@https://registry.npmjs.org/@expo/image-utils/-/image-utils-0.12.7.tgz 0ms (cache hit)
+69 silly tarball no local data for expo-font@https://registry.npmjs.org/expo-font/-/expo-font-13.0.4.tgz. Extracting by manifest.
+70 silly tarball no local data for @expo/image-utils@https://registry.npmjs.org/@expo/image-utils/-/image-utils-0.12.7.tgz. Extracting by manifest.
+71 http fetch GET 200 https://registry.npmjs.org/expo-constants/-/expo-constants-17.0.8.tgz 133ms (cache miss)
+72 http fetch GET 200 https://registry.npmjs.org/expo-font/-/expo-font-13.0.4.tgz 253ms (cache miss)
+73 http fetch GET 200 https://registry.npmjs.org/@expo/image-utils/-/image-utils-0.12.7.tgz 381ms (cache miss)
+74 silly CHANGE node_modules/expo-font
+75 silly CHANGE node_modules/expo-constants
+76 silly REMOVE node_modules/expo-constants/node_modules/@expo/env
+77 silly ADD node_modules/expo-asset/node_modules/semver
+78 silly ADD node_modules/expo-asset/node_modules/@expo/image-utils
+79 silly REMOVE node_modules/expo/node_modules/expo-font
+80 silly REMOVE node_modules/expo/node_modules/expo-constants
+81 silly REMOVE node_modules/expo/node_modules/expo-asset
+82 verbose cwd C:\Users\hp\OneDrive\Documents\React-native
+83 verbose os Windows_NT 10.0.26300
+84 verbose node v24.12.0
+85 verbose npm  v11.6.2
+86 verbose exit 0
+87 info ok
